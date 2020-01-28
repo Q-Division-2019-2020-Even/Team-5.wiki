@@ -32,3 +32,22 @@
 |2.|Machine should be portable.|
 |3.|Machine should be flexible.|
 |4.|Machine should be easily controlled.|
+|5.|Machine should be User-friendly|
+
+--------------------------------------------------------------------------------------------------------------------------
+**_Problem definitiion version 1.1 :_**Design the semi-automatic robotic arm machine,which should be flexible and easily controllable,it should be portable and user-friendly
+--------------------------------------------------------------------------------------------------------------------------
+
+**1.4 Identify Constraints**
+
+|Sl.No|Contraints|
+|------------------|---------------------------|
+|1.|Dimensions |
+|2.|Machine should have 5 movements|
+|3.|weight limit that it should lift |
+|4.|The machine should work continuously for 3 hrs|
+|5.|Cost of the machine should be less than 4000|
+|6.|The machine should pick object from maximum distance of |
+|7.|machine should drop 2 objects in assembly line per minute|
+
+--------------------------------------------------------------------------------------------------------------------------
