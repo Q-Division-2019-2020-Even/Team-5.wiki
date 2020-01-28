@@ -1,4 +1,4 @@
-                                       ****** 1. Problem Definition******
+                                        **1. Problem Definition**
 **Need statement**: In a car manufacturing industry,there is a need for a machine which can be able to pick the objects from differnt directions and drop the objects in the assembley line.
 
 **1.1 Question and answer**
