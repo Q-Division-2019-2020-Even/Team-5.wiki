@@ -23,3 +23,12 @@
 |Cost|Machine should be built within the budget|
 |Material to be used|Materials used to build the machine should be strong enough to withstand the weight of the object|
 |Number of objects to be dropped in the assembly of line|2 Objects per minute|
+
+**1.3 Identify the Client's Objectives**
+
+|Sl.No|Objectives|
+|------------------|-----------------------------------------------------------------------------------------------------|
+|1.|Machine should be Semi-automatic.|
+|2.|Machine should be portable.|
+|3.|Machine should be flexible.|
+|4.|Machine should be easily controlled.|
