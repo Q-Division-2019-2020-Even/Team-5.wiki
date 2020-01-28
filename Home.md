@@ -14,3 +14,12 @@
 |7.|How much distance the arm should reach to pick the objects?|Reach of arm should be |constraints|
 |8.|How many movements should the machine contain?|The machine should have 5 movements|constraints|
 |9.|What other features do you need?|**1**. Should sense the objects automatically.**2**. Should be able to rotate the objects in suggested direction for some activities. **3**.Picked objects should be assembled in the line.|functions|
+
+**1.2 Basic Survey and requirements**
+
+|Observation from the Surveys|Requirements|
+|-------------------------------------|---------------------------------------------------------------------------|
+|Weight of the machine|It should be easy to carry and transportable|
+|Cost|Machine should be built within the budget|
+|Material to be used|Materials used to build the machine should be strong enough to withstand the weight of the object|
+|Number of objects to be dropped in the assembly of line|2 Objects per minute|
