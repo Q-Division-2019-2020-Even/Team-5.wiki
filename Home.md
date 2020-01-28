@@ -35,7 +35,8 @@
 |5.|Machine should be User-friendly|
 
 --------------------------------------------------------------------------------------------------------------------------
-**_Problem definitiion version 1.1 :_**Design the semi-automatic robotic arm machine,which should be flexible and easily controllable,it should be portable and user-friendly
+_**Probem definition version 1.1 :**_Design the semi-automatic robotic arm machine,which should be flexible and easily controllable,it should be portable and user-friendly
+
 --------------------------------------------------------------------------------------------------------------------------
 
 **1.4 Identify Constraints**
@@ -51,3 +52,17 @@
 |7.|machine should drop 2 objects in assembly line per minute|
 
 --------------------------------------------------------------------------------------------------------------------------
+**Problem definition version 1.2**:Design the semi-automatic robotic arm machine,which should be flexible and easily controllable,it should be portable and user-friendly.the machine should not exceed the volume of 5 cubic feets,should be able to drop 2 objects in assembly line per minute,budget to build should not exceed Rs.4000,it should pick object from the maximum distance of _ cm and it should have 5 movements.
+
+--------------------------------------------------------------------------------------------------------------------------
+
+**1.5 Establish Functions**
+
+|Sl.no|Functions|
+|----------------------|---------------------|
+|1.|Should pick the objects from different directions|
+|2.|Should sense the objects automatically|
+|3.|Picked objects should be assembled in the line|
+|4.|Rotate the picked objects|
+|5.|Placing the objects smoothly|
+|6.|Detect the objects in the assembly line on its own|
