@@ -51,7 +51,7 @@
 |7.|Machine should drop 2 objects in assembly line per minute|
 
 --------------------------------------------------------------------------------------------------------------------------
-**Problem definition version 1.2** : Design the semi-automatic robotic arm machine,which should be flexible and easily controllable,it should be portable and user-friendly.the machine should not exceed the volume of 5 cubic feets,should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000,it should pick object from the maximum distance of _ cm and it should have 5 movements.
+**Problem definition version 1.2** : Design the semi-automatic robotic arm machine, which should be flexible and easily controllable, which should also be portable. The machine should not exceed the volume of 5 cubic feet, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000, it should pick an object from the maximum distance of _ cm and it should have 5 movements.
 
 --------------------------------------------------------------------------------------------------------------------------
 
