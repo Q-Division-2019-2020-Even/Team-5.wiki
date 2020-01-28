@@ -31,8 +31,7 @@
 |1.|Machine should be Semi-automatic.|
 |2.|Machine should be portable.|
 |3.|Machine should be flexible.|
-|4.|Machine should be easily controlled.|
-|5.|Machine should be User-friendly|
+|4.|Machine should be easily controllable.|
 
 --------------------------------------------------------------------------------------------------------------------------
 **Probem definition version 1.1** : Design the semi-automatic robotic arm machine,which should be flexible and easily controllable,it should be portable and user-friendly
@@ -45,14 +44,15 @@
 |------------------|---------------------------|
 |1.|Dimensions |
 |2.|Machine should have 5 movements|
-|3.|weight limit that it should lift |
+|3.|Weight limit that it should lift |
 |4.|The machine should work continuously for 3 hrs|
 |5.|Cost of the machine should be less than 4000|
-|6.|The machine should pick object from maximum distance of |
-|7.|machine should drop 2 objects in assembly line per minute|
+|6.|The machine should pick an object from a maximum distance of |
+|7.|Machine should drop 2 objects in assembly line per minute|
+|8.|
 
 --------------------------------------------------------------------------------------------------------------------------
-**Problem definition version 1.2** : Design the semi-automatic robotic arm machine,which should be flexible and easily controllable,it should be portable and user-friendly.the machine should not exceed the volume of 5 cubic feets,should be able to drop 2 objects in assembly line per minute,budget to build should not exceed Rs.4000,it should pick object from the maximum distance of _ cm and it should have 5 movements.
+**Problem definition version 1.2** : Design the semi-automatic robotic arm machine,which should be flexible and easily controllable,it should be portable and user-friendly.the machine should not exceed the volume of 5 cubic feets,should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000,it should pick object from the maximum distance of _ cm and it should have 5 movements.
 
 --------------------------------------------------------------------------------------------------------------------------
 
