@@ -1,5 +1,5 @@
 |sl.no|Questions|Answers|objectives/constraints/functions|
-|------|-----------------------|---------------------------|-----------------------|
+|------|-------------------------------------------------|-------------------------------------|---------------------------|
 |1.|Should the machine be automatic or manual?|The machine should be semi-automatic.|objective|
 |2.|Machine should be fixed or portable?|The machine should be portable.|objective|
 |3.|What should be the size of the machine?|Dimensions: |constraints|
@@ -8,4 +8,4 @@
 |6.|How much should the machine can cost?|Within Rs.4000|constraints|
 |7.|How much distance the arm should reach to pick the objects?|Reach of arm should be |constaints|
 |8.|How many movements should the machine contain?|The machine should have 5 movements|constaints|
-|9.|What other features do you need?|
+|9.|What other features do you need?|**1**. Should sense the objects automatically.**2**. Should be able to rotate the objects in suggested direction for some activities. **3**.Picked objects should be assembled in the line.|functions|
