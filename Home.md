@@ -1,5 +1,5 @@
                                         **1. Problem Definition**
-**Need statement**: In a car manufacturing industry,there is a need for a machine which can be able to pick the objects from differnt directions and drop the objects in the assembley line.
+**Need statement**: In a car manufacturing industry, there is a need for a machine which can be able to pick the objects from different directions and drop the objects in the assembly line.
 
 **1.1 Question and answer**
 
@@ -10,8 +10,8 @@
 |3.|What should be the size of the machine?|Dimensions: |constraints|
 |4.|What should be the weight of the machine?|Less than |constraints|
 |5.|What should be the maximum weight the machine should lift?|weight should be |constraints|
-|6.|How much should the machine can cost?|Within Rs.4000|constraints|
-|7.|How much distance the arm should reach to pick the objects?|Reach of arm should be |constraints|
+|6.|How much the machine can cost?| Within Rs.4000|constraints|
+|7.|How much distance the arm should reach to pick the objects?|Reach of the arm should be |constraints|
 |8.|How many movements should the machine contain?|The machine should have 5 movements|constraints|
 |9.|What other features do you need?|**1**. Should sense the objects automatically.**2**. Should be able to rotate the objects in suggested direction for some activities. **3**.Picked objects should be assembled in the line.|functions|
 
@@ -34,7 +34,7 @@
 |4.|Machine should be easily controllable.|
 
 --------------------------------------------------------------------------------------------------------------------------
-**Probem definition version 1.1** : Design the semi-automatic robotic arm machine,which should be flexible and easily controllable,it should be portable and user-friendly
+**Problem definition version 1.1** : Design the semi-automatic robotic arm machine, which should be flexible and easily controllable, it should be portable and user-friendly
 
 --------------------------------------------------------------------------------------------------------------------------
 
@@ -43,12 +43,11 @@
 |Sl.No|Contraints|
 |------------------|---------------------------|
 |1.|Dimensions |
-|2.|Machine should have 5 movements|
+|2.|Machine should have 5 Degrees of Freedom|
 |3.|Weight limit that it should lift |
 |4.|The machine should work continuously for 3 hrs|
 |5.|Cost of the machine should be less than 4000|
-|6.|The machine should pick an object from a maximum distance of |
-|7.|Machine should drop 2 objects in assembly line per minute|
+|6.|Machine should drop 2 objects in assembly line per minute|
 
 --------------------------------------------------------------------------------------------------------------------------
 **Problem definition version 1.2** : Design the semi-automatic robotic arm machine, which should be flexible and easily controllable, which should also be portable. The machine should not exceed the volume of 5 cubic feet, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000, it should pick an object from the maximum distance of _ cm and it should have 5 movements.
@@ -59,11 +58,12 @@
 
 |Sl.no|Functions|
 |----------------------|---------------------|
-|1.|Should pick the objects from different directions|
-|2.|Should sense the objects automatically|
-|3.|Should drop the objects in the assembly of line|
-|4.|Rotate the picked objects|
-|5.|Placing the objects smoothly|
-
+|1.|The Base of the arm rotates 360°.|
+|2.|The main shaft moves in order to control the stretch of the arm.|
+|3.|Picks and drops the objects in the assembly of line.|
+|4.|A part of the arm bends to pick and place the object.|
+|5.|A part of the arm can be rotated when the object is picked.|
+|6.|Have the on/off switch to operate.|
+|7.|Contains a grip to safely hold the picked objects.|
 --------------------------------------------------------------------------------------------------------------------------
-**Problem definition version 1.3** : Design the semi-automatic robotic arm machine,which should be flexible and easily controllable,it should be portable and user-friendly.the machine should not exceed the volume of 5 cubic feets,should be able to drop 2 objects in assembly line per minute,budget to build should not exceed Rs.4000,it should pick object from the maximum distance of _ cm and it should have 5 movements.Machine should be detect the objects automatically and pick the objects from the different direction,it should drop the objects in the assembly line. 
+**Problem definition version 1.3** : Design the semi-automatic robotic arm machine, which should be flexible and easily controllable, it should be portable and user-friendly.the machine should not exceed the volume of 5 cubic feet, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000, it should pick object from the maximum distance of _ cm and it should have 5 movements. The machine should detect the objects automatically and pick the objects from a different direction, it should drop the objects in the assembly line. 
