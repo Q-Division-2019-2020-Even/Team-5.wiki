@@ -15,6 +15,7 @@
 |8.|How many movements should the machine contain?|The machine should have 5 movements|constraints|
 |9.|What other features do you need?|**1**. Should sense the objects automatically.**2**. Should be able to rotate the objects in suggested direction for some activities. **3**.Picked objects should be assembled in the line.|functions|
 
+
 **1.2 Basic Survey and requirements**
 
 |Observation from the Surveys|Requirements|
@@ -28,10 +29,10 @@
 
 |Sl.No|Objectives|
 |------------------|-----------------------------------------------------------------------------------------------------|
-|1.|Machine should be Semi-automatic.|
-|2.|Machine should be portable.|
-|3.|Machine should be flexible.|
-|4.|Machine should be easily controllable.|
+|1.|Semi-automatic.|
+|2.|Portability.|
+|3.|User friendly.|
+|4.|Accept inputs from User.|
 
 --------------------------------------------------------------------------------------------------------------------------
 **Problem definition version 1.1** : Design the semi-automatic robotic arm machine, which should be flexible and easily controllable, it should be portable and user-friendly
@@ -67,3 +68,5 @@
 |7.|Contains a grip to safely hold the picked objects.|
 --------------------------------------------------------------------------------------------------------------------------
 **Problem definition version 1.3** : Design the semi-automatic robotic arm machine, which should be flexible and easily controllable, it should be portable and user-friendly.the machine should not exceed the volume of 5 cubic feet, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000, it should pick object from the maximum distance of _ cm and it should have 5 movements. The machine should detect the objects automatically and pick the objects from a different direction, it should drop the objects in the assembly line. 
+
+***
