@@ -4,7 +4,7 @@
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|--------------------------------|--------------|-------------|--------------|--------------|
 |1.|Controller|MIT app| Pre-built program|joystick|Hand motion|
-||||![joystick](http://i.ebayimg.com/00/s/NTAwWDUwMA==/z/4MUAAOxycD9TVk6o/$_103.JPG?set_id=2)|
+|||||![joystick](http://i.ebayimg.com/00/s/NTAwWDUwMA==/z/4MUAAOxycD9TVk6o/$_103.JPG?set_id=2)|![hand](https://tse3.mm.bing.net/th?id=OIP.OHiPvduolmV1vYMXLDtb7wHaHa&pid=Api&P=0&w=300&h=300)|
 |2.|Movement of Base|Rotation about the base|forward and backward movement|guided bar sliding|
 |3.|sensors|IR sensor|proximity sensors|Ultrasonic sensors|
 |||![IR sensor](http://i.ebayimg.com/00/s/NTAwWDUwMA==/z/RxYAAOxyUylTVh8E/$_103.JPG?set_id=2)|![proxy sensor](https://tse4.mm.bing.net/th?id=OIP.GLOYqR9AaOOgnxKoWlYTpAAAAA&pid=Api&P=0&w=300&h=300)|![ultrasonic](https://tse2.mm.bing.net/th?id=OIP.PL9iGzMw7CSS2SGl1OwAgwAAAA&pid=Api&P=0&w=300&h=300)|
