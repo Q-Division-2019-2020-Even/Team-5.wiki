@@ -26,19 +26,16 @@ As mentioned above, it is important that the final robot design be easy to repro
  
 
  
-sensors and peripherals in addition to a controller and programming environment.   Together these systems allow a designer to quickly build robot prototypes with little or no fabrication.  The details of the LEGO controller, programming environment, and electronic components are described in later sections.  Figure 2 shows the basic TETRIX robotics kit. 
+sensors and peripherals in addition to a controller and programming environment.   Together these systems allow a designer to quickly build robot prototypes with little or no fabrication.  The details of the LEGO controller, programming environment, and electronic components are described in later sections.  Figure 2 shows the basic TETRIX robotics kit.
+ 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/image.2.jpeg)
+
 Figure 2: TETRIX robotic kit. 
  
 Although the use of TETRIX components reduces the effort and time required to design and build the system, not all of the components were initially available.  Thus, the arm needed to be designed before the components were acquired.  The Solid Works CAD tool was used to accomplish this.  Solid Works is a modeling and simulation environment capable of representing three dimensional shapes in space in addition to material properties.  An online CAD library was used to acquire models of most of the TETRIX and LEGO components.  These individual models are combined in an assembly that defines the spatial and kinematic relationships between them.  The resulting virtual assembly is used to evaluate the moments of inertia, mass, volume, physical dimensions, etc. at a component or system level.  Also, this assembly is used to simulate motion between the components.  This allows the designer to check for collision between parts, analyze the range of motion of the entire system, and visualize its performance before anything is physically made.  Approximately eight design iterations were investigated with this tool before parts were ordered and very little was changed from the CAD model once it was actually built.  Figure 3 shows the final model of the arm without any custom fabricated parts.
 ![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/image.3.jpeg )
  
 Figure 3: Solid model of robot arm and hand assembly. 
- 
-
- 
- 
-
  
 This model does not include some of the hard ware necessary to complete the assembly in addition to the hand.  Figure 4, shows the complete TETRIX assembly and hand. 
  ![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/image.4.jpeg)
@@ -55,6 +52,7 @@ the most familiar with. This will be discussed further later on in the report. T
 ![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/image6.jpeg)
 
 The motors we used were Textrix DC motors available from Lego Robotics. The motors run at 152rpm at full power and provide 300oz-in torque and require 12V to operate. Within the software the speed can be controlled by setting the percentage of the motor speed to lower the RPM of the shaft. This gives the motors more versatility when used in projects where more torque than can be provided by a servo is needed, but the slower speed of the servo is still desired. This was useful in our application a servo motor would not have been able to hold up the weight of our robotic arm, but we still needed slower movement for a more realistic appearance and allow more control for the user. The disadvantage of using motors in this situation is they are heavy and more difficult to mount than a servo would be. We installed encoders for position control, but we did not use them for this part of the project. The operation of the encoders will be talked about later in the report. 
+![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/image.7.jpeg)
 The motors are powered and controlled using a HiTechnic DC motor controller. This motor controller interfaces the motor with the NXT brick as well as providing power to the motor itself. Each motor controller can operate two 12V Tetrix motors as well as interface with motor encoders which will be discussed later. It is this motor controller that allows the motor speed to be adjusted by changing the power level supplied to the motor by using an internal PID algorithm.  
 ![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/image8.jpeg)
 
