@@ -11,3 +11,4 @@
 |4.|Grippers|Vacuume gripper|servo-electrical gripper|Phenumatic gripper|
 |||![vacuum gripper](https://www.hellopro.fr/images/produit-3/3/9/7/ventouse-vacuum-gripper-system-5793.jpg)|![servo grip](https://www.servocity.com/assets/images/637104_-_gripper_kit_with_quarter__2_.jpg)|![p gripp](https://tse3.mm.bing.net/th?id=OIP.RFfSf00OO2QBC1b5Jfo-nAHaHa&pid=Api&P=0&w=300&h=300)|
 |5.|Rotation of Base|Servo motor|DC motor|Stepper motor|
+|||||![step](https://tse4.mm.bing.net/th?id=OIP.5l5cVx7-YafW_I9FWHkvCgAAAA&pid=Api&P=0&w=300&h=300)|
