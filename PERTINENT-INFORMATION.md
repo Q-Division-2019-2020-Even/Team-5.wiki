@@ -41,7 +41,7 @@ Figure 3: Solid model of robot arm and hand assembly.
 
  
 This model does not include some of the hard ware necessary to complete the assembly in addition to the hand.  Figure 4, shows the complete TETRIX assembly and hand. 
- 
+ ![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/image.4.jpeg)
 Figure 4: Final TETRIX robot arm and hand assembly. 
  
 In addition to the stock TETRIX components, welding rod was used to fashion the fingers of the hand.  The plate that the fingers attach to was also fabricated.  A list of the modified TETRIX components is in the appendix. 
