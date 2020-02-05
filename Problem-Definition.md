@@ -30,8 +30,8 @@
 |------------------|-----------------------------------------------------------------------------------------------------|
 |1.|Semi-automatic.|
 |2.|Portability.|
-|3.|Assemble objects in line.|
-|4.|Accept inputs from User.|
+|3.||
+|4.|Accept the inputs from the user|
 
 --------------------------------------------------------------------------------------------------------------------------
 **Problem definition version 1.1** : Design the semi-automatic robotic arm machine, which should be flexible and easily controllable, it should be portable and user-friendly
