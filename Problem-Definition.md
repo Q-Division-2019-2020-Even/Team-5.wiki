@@ -58,14 +58,15 @@
 |Sl.no|Functions|
 |----------------------|---------------------|
 |1.|The Base of the arm rotates 360°.|
-|2.|The main shaft moves in order to control the stretch of the arm.|
+|2.|The elbow moves in order to control the stretch of the arm.|
 |3.|Picks and drops the objects in the assembly of line.|
-|4.|A part of the arm bends to pick and place the object.|
+|4.|A  of the arm bends to pick and place the object.|
 |5.|A part of the arm can be rotated when the object is picked.|
 |6.|Have the on/off switch to operate.|
 |7.|Contains a grip to safely hold the picked objects.|
 |8.| Drop the object safely in the required position.|
 --------------------------------------------------------------------------------------------------------------------------
-**Problem definition version 1.3** : Design the semi-automatic robotic arm machine, which should be flexible and easily controllable, it should be portable and user-friendly.the machine should not exceed the volume of 5 cubic feet, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000, it should pick object from the maximum distance of _ cm and it should have 5 movements. The machine should detect the objects automatically and pick the objects from a different direction, it should drop the objects in the assembly line. 
+**Problem definition version 1.3** : Design the semi-automatic robotic arm machine, which should be semiautomatic,portable and accepts the user input to pick the object.The machine should not exceed the volume of 15 cubic cm, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000, it should pick object from the maximum distance of 15 cm and it should have 5 degree of freedom. The machine base should be rotated ,axis 1,axis 2 have to bent in order to pick the objects from a different direction, it should drop the objects in the assembly line. 
 
 ***
+
