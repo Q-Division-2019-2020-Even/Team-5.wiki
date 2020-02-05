@@ -7,8 +7,8 @@
 |------|-------------------------------------------------|-------------------------------------|---------------------------|
 |1.|Should the machine be automatic or manual?|The machine should be semi-automatic.|objective|
 |2.|Machine should be fixed or portable?|The machine should be portable.|objective|
-|3.|What should be the size of the machine?|Dimensions: |constraints|
-|4.|What should be the weight of the machine?|Less than |constraints|
+|3.|What should be the size of the machine?|Dimensions:5 cubic cm |constraints|
+|4.|What should be the weight of the machine?|Less than 2 kg |constraints|
 |5.|What should be the maximum weight the machine should lift?|weight should be |constraints|
 |6.|How much the machine can cost?| Within Rs.4000|constraints|
 |7.|How much distance the arm should reach to pick the objects?|Reach of the arm should be |constraints|
@@ -43,12 +43,11 @@
 
 |Sl.No|Contraints|
 |------------------|---------------------------|
-|1.|Dimensions |
+|1.|Dimensions 5 cubic cm |
 |2.|Machine should have 5 Degrees of Freedom|
-|3.|Weight limit that it should lift |
-|4.|The machine should work continuously for 3 hrs|
-|5.|Cost of the machine should be less than 4000|
-|6.|Machine should drop 2 objects in assembly line per minute|
+|3.|The machine should work continuously for 3 hrs|
+|4.|Cost of the machine should be less than 4000|
+|5.|Machine should drop 2 objects in assembly line per minute|
 
 --------------------------------------------------------------------------------------------------------------------------
 **Problem definition version 1.2** : Design the semi-automatic robotic arm machine, which should be flexible and easily controllable, which should also be portable. The machine should not exceed the volume of 5 cubic feet, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000, it should pick an object from the maximum distance of _ cm and it should have 5 movements.
