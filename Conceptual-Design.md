@@ -1,2 +1,6 @@
 ## Conceptual Design
 ![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/Design-1.jpeg)
+# Design-1
+
+![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/design-2.jpeg)
+# Design-2
