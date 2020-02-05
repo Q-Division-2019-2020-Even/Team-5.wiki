@@ -4,3 +4,8 @@
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/design-2.jpeg)
 # Design-2
+
+![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/design-3.jpeg)
+# Design-3
+
+
