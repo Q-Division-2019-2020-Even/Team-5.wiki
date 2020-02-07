@@ -34,7 +34,7 @@
 |4.|Accept the inputs from the user|
 
 --------------------------------------------------------------------------------------------------------------------------
-**Problem definition version 1.1** : Design the semi-automatic robotic arm machine, 
+**Problem definition version 1.1** : Design the semi-automatic robotic arm machine,which is portable which accepts the user inputs to pick and place the objects.
 
 --------------------------------------------------------------------------------------------------------------------------
 
@@ -49,7 +49,7 @@
 |5.|Machine should drop 2 objects in assembly line per minute.|
 
 --------------------------------------------------------------------------------------------------------------------------
-**Problem definition version 1.2** : Design the semi-automatic robotic arm machine, which should be flexible and easily controllable, which should also be portable. The machine should not exceed the volume of 5 cubic feet, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000, it should pick an object from the maximum distance of _ cm and it should have 5 movements.
+**Problem definition version 1.2** : Design the semi-automatic robotic arm machine, which should be portable,accept the user inputs for picking and dropping the objects,The machine should not exceed the volume of __ cubic cm, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000,it contains 5 degrees of freedom and the machine should work continuously for 3 hours.
 
 --------------------------------------------------------------------------------------------------------------------------
 
@@ -57,16 +57,15 @@
 
 |Sl.no|Functions|
 |----------------------|---------------------|
-|1.|The Base of the arm supports 360° reach around it.|
-|2.|The elbow moves in order to control the stretch of the arm.|
+|1.|The Base of the arm supports 360° reach around it|
+|2.|Contains a grip to safely hold the picked objects.|
 |3.|Picks and drops the objects in the assembly of line.|
-|4.|A  of the arm bends to pick and place the object.|
-|5.|A part of the arm can be rotated when the object is picked.|
+|4.|A shoulder,elbow,wrist bends to pick and place the object.|
+|5.|A gripper of the arm can be rotated when the object is picked.|
 |6.|Have the on/off switch to operate.|
-|7.|Contains a grip to safely hold the picked objects.|
-|8.| Drop the object safely in the required position.|
+|7.| Drop the object safely in the required position.|
 --------------------------------------------------------------------------------------------------------------------------
-**Problem definition version 1.3** : Design the semi-automatic robotic arm machine, which should be semiautomatic, portable and accepts the user input to pick the object. The machine should not exceed the volume of 15 cubic cm, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000, it should pick an object from the maximum distance of 15 cm and it should have 5 degrees of freedom. The machine base should support the 360° reach around it. Also should have at least 2 axes dedicated for bending and reaching.  
+**Problem definition version 1.3** : Design the semi-automatic robotic arm machine, which should be portable,accept the user inputs for picking and dropping the objects,The machine should not exceed the volume of __ cubic cm, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000,it contains 5 degrees of freedom and the machine should work continuously for 3 hours.
 
 ***
 
