@@ -4,7 +4,7 @@
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|--------------------------------|--------------|-------------|--------------|--------------|
 |1.|Controller|MIT App Inventor|Potentiometer|joystick|Hand motion|
-|||||![joystick](http://i.ebayimg.com/00/s/NTAwWDUwMA==/z/4MUAAOxycD9TVk6o/$_103.JPG?set_id=2)|![hand](https://tse3.mm.bing.net/th?id=OIP.OHiPvduolmV1vYMXLDtb7wHaHa&pid=Api&P=0&w=300&h=300)|
+||||![](https://www.amplifiedparts.com/sites/default/files/styles/uc_product/public/uc_products/r-v4d7kl-m-16.webp)|![joystick](http://i.ebayimg.com/00/s/NTAwWDUwMA==/z/4MUAAOxycD9TVk6o/$_103.JPG?set_id=2)|![hand](https://tse3.mm.bing.net/th?id=OIP.OHiPvduolmV1vYMXLDtb7wHaHa&pid=Api&P=0&w=300&h=300)|
 |2.|Movement of Base|Rotation about the base|Forward and backward movement|Guided bar sliding|Pnumatic linear action|
 |3.|Grippers|Vacuume gripper|servo-electrical gripper|Pnumatic gripper|Hydrolic gripper|
 |||![vacuum gripper](https://www.hellopro.fr/images/produit-3/3/9/7/ventouse-vacuum-gripper-system-5793.jpg)|![servo grip](https://www.servocity.com/assets/images/637104_-_gripper_kit_with_quarter__2_.jpg)|![p gripp](https://tse3.mm.bing.net/th?id=OIP.RFfSf00OO2QBC1b5Jfo-nAHaHa&pid=Api&P=0&w=300&h=300)|![H gripp](https://www.oedigital.com/news/images/items/w/webtool_cable_gripper_300.jpg)|
