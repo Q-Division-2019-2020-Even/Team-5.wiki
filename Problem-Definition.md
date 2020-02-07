@@ -42,11 +42,11 @@
 
 |Sl.No|Contraints|
 |------------------|----------------------|
-|1.|Dimensions 5 cubic cm |
-|2.|Machine should have 5 Degrees of Freedom|
-|3.|The machine should work continuously for 3 hrs|
-|4.|Cost of the machine should be less than 4000|
-|5.|Machine should drop 2 objects in assembly line per minute|
+|1.|Dimensions 500 cubic cm.|
+|2.|Machine should have 5 Degrees of Freedom.|
+|3.|The machine should work continuously for 3 hrs.|
+|4.|Cost of the machine should be less than 4000.|
+|5.|Machine should drop 2 objects in assembly line per minute.|
 
 --------------------------------------------------------------------------------------------------------------------------
 **Problem definition version 1.2** : Design the semi-automatic robotic arm machine, which should be flexible and easily controllable, which should also be portable. The machine should not exceed the volume of 5 cubic feet, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000, it should pick an object from the maximum distance of _ cm and it should have 5 movements.
