@@ -9,4 +9,4 @@
 |3.|Grippers|Vacuume gripper|servo-electrical gripper|Pnumatic gripper|Hydrolic gripper|
 |||![vacuum gripper](https://www.hellopro.fr/images/produit-3/3/9/7/ventouse-vacuum-gripper-system-5793.jpg)|![servo grip](https://www.servocity.com/assets/images/637104_-_gripper_kit_with_quarter__2_.jpg)|![p gripp](https://tse3.mm.bing.net/th?id=OIP.RFfSf00OO2QBC1b5Jfo-nAHaHa&pid=Api&P=0&w=300&h=300)|![H gripp](https://www.oedigital.com/news/images/items/w/webtool_cable_gripper_300.jpg)|
 |4.|Rotation of Base|Servo motor|DC motor|Stepper motor|
-|||![servo](https://tse1.mm.bing.net/th?id=OIP.ZlrX_rfa4uC3K31o-72iYQAAAA&pid=Api&P=0&w=300&h=300)||![step](https://tse4.mm.bing.net/th?id=OIP.5l5cVx7-YafW_I9FWHkvCgAAAA&pid=Api&P=0&w=300&h=300)|
+|||![servo](https://tse1.mm.bing.net/th?id=OIP.ZlrX_rfa4uC3K31o-72iYQAAAA&pid=Api&P=0&w=300&h=300)|![DC motor](https://aws.robu.in/wp-content/uploads/2015/10/robu-2.jpg)|![step](https://tse4.mm.bing.net/th?id=OIP.5l5cVx7-YafW_I9FWHkvCgAAAA&pid=Api&P=0&w=300&h=300)|
