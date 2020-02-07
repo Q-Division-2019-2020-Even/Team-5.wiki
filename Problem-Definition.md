@@ -30,18 +30,18 @@
 |------------------|-----------------------------------------------------------------------------------------------------|
 |1.|Semi-automatic.|
 |2.|Portability.|
-|3.|Safety|
+|3.|Machine should handle the picked objects safe|
 |4.|Accept the inputs from the user|
 
 --------------------------------------------------------------------------------------------------------------------------
-**Problem definition version 1.1** : Design the semi-automatic robotic arm machine, which should be flexible and easily controllable, it should be portable and user-friendly
+**Problem definition version 1.1** : Design the semi-automatic robotic arm machine, 
 
 --------------------------------------------------------------------------------------------------------------------------
 
 **1.4 Identify Constraints**
 
 |Sl.No|Contraints|
-|------------------|---------------------------|
+|------------------|----------------------|
 |1.|Dimensions 5 cubic cm |
 |2.|Machine should have 5 Degrees of Freedom|
 |3.|The machine should work continuously for 3 hrs|
