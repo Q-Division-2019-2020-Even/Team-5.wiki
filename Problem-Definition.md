@@ -12,7 +12,7 @@
 |5.|How much the machine can cost?| Within Rs.4000|constraints|
 |6.|How much distance the arm should reach to pick the objects?|Reach of the arm should be 15 cm |constraints|
 |7.|How many movements should the machine contain?|The machine should have 5 movements|constraints|
-|8.|What other features do you need?|**1**. Should sense the objects automatically.**2**. Should be able to rotate the objects in suggested direction for some activities. **3**.Picked objects should be assembled in the line.|functions|
+|8.|What other features do you need?|**1**. Should be able to rotate the objects in suggested direction for some activities. **2**.should hold picked objects tightly **3**.Picked objects should be assembled in the line.|functions|
 
 
 **1.2 Basic Survey and requirements**
