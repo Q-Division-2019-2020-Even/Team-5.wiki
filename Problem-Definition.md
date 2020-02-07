@@ -57,7 +57,7 @@
 
 |Sl.no|Functions|
 |----------------------|---------------------|
-|1.|The Base of the arm rotates 360°.|
+|1.|The Base of the arm supports 360° reach around it.|
 |2.|The elbow moves in order to control the stretch of the arm.|
 |3.|Picks and drops the objects in the assembly of line.|
 |4.|A  of the arm bends to pick and place the object.|
