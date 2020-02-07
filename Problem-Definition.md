@@ -59,13 +59,13 @@
 |----------------------|---------------------|
 |1.|The Base of the arm supports 360° reach around it|
 |2.|Contains a grip to safely hold the picked objects.|
-|3.|Picks and drops the objects in the assembly of line.|
+|3.|Picks objects from different directions.|
 |4.|A shoulder,elbow,wrist bends to pick and place the object.|
 |5.|A gripper of the arm can be rotated when the object is picked.|
 |6.|Have the on/off switch to operate.|
-|7.| Drop the object safely in the required position.|
+|7.| Drop the object safely in the assembly of line.|
 --------------------------------------------------------------------------------------------------------------------------
-**Problem definition version 1.3** : Design the semi-automatic robotic arm machine, which should be portable,accept the user inputs for picking and dropping the objects,The machine should not exceed the volume of __ cubic cm, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000,it contains 5 degrees of freedom and the machine should work continuously for 3 hours.
+**Problem definition version 1.3** : Design the semi-automatic robotic arm machine, which should be portable,accept the user inputs for picking and dropping the objects,The machine should not exceed the volume of __ cubic cm, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000,it contains 5 degrees of freedom and the arm should pick the objects from the different direction and drop it in assembly of line.
 
 ***
 
