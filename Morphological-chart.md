@@ -3,7 +3,7 @@
 ***
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|--------------------------------|--------------|-------------|--------------|--------------|
-|1.|Controller|MIT App Inventor| Pre-built program|joystick|Hand motion|
+|1.|Controller|MIT App Inventor|Potentiometer|joystick|Hand motion|
 |||||![joystick](http://i.ebayimg.com/00/s/NTAwWDUwMA==/z/4MUAAOxycD9TVk6o/$_103.JPG?set_id=2)|![hand](https://tse3.mm.bing.net/th?id=OIP.OHiPvduolmV1vYMXLDtb7wHaHa&pid=Api&P=0&w=300&h=300)|
 |2.|Movement of Base|Rotation about the base|Forward and backward movement|Guided bar sliding|Pnumatic linear action|
 |3.|Grippers|Vacuume gripper|servo-electrical gripper|Pnumatic gripper|Hydrolic gripper|
