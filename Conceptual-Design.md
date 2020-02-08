@@ -1,6 +1,6 @@
 ## Conceptual Design
 # Design-1
-
+![]()
 ### Control:
 Will make use of 5 potentiometers connected to aurdino and each potentiometer controls one degree of freedom.
 ### Working:
