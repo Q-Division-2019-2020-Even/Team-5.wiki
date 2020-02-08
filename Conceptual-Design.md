@@ -1,19 +1,19 @@
 ## Conceptual Design
 # Design-1
-![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/Design-1.jpeg)
+
 ### Control:
 Will make use of 5 potentiometers connected to aurdino and each potentiometer controls one degree of freedom.
 ### Working:
 Will make use of 4 servo motors and a DC motor in total which can be supplied with 2 24W power adapters.
 
 # Design-2
-![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/design-2.jpeg)
+
 
 # Design-3
-![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/design-3.jpeg)
+
 
 # Design-4
-![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/design-4.jpeg)
+
 ### Control:
 Will make use of MIT App Inventor to control the movements.
 ### Working:
