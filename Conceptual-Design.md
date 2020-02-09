@@ -1,6 +1,6 @@
 ## Conceptual Design
 # Design-1
-![]()
+![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/Design%201.jpeg?raw=true)
 ### Control:
 Will make use of 5 potentiometers connected to aurdino and each potentiometer controls one degree of freedom.
 ### Working:
