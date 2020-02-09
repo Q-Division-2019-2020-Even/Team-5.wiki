@@ -10,7 +10,7 @@ Will make use of 4 servo motors and a DC motor in total which can be supplied wi
 ![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/Design%202.jpeg?raw=true)
 
 # Design-3
-
+![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/Design%203.jpeg?raw=true)
 
 # Design-4
 
