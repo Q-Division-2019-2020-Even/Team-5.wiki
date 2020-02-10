@@ -19,8 +19,8 @@
 
 |Observation from the Surveys|Requirements|
 |-------------------------------------|---------------------------------------------------------------------------|
-|Weight of the machine|It should be easy to carry and transportable|
-|Cost|Machine should be built within the budget|
+|Weight of the machine|It should be easy to carry and transportable i.e, below 2 kgs|
+|Cost|Machine should be built within the budget of Rs.4000|
 |Material to be used|Materials used to build the machine should be strong enough to withstand the weight of the object|
 |Number of objects to be dropped in the assembly of line|2 Objects per minute|
 
@@ -42,14 +42,14 @@
 
 |Sl.No|Contraints|
 |------------------|----------------------|
-|1.|Dimensions 500 cubic cm.|
+|1.|Dimensions 1000 cubic cm.|
 |2.|Machine should have 5 Degrees of Freedom.|
 |3.|The machine should work continuously for 3 hrs.|
 |4.|Cost of the machine should be less than 4000.|
 |5.|Machine should drop 2 objects in assembly line per minute.|
 
 --------------------------------------------------------------------------------------------------------------------------
-**Problem definition version 1.2** : Design the semi-automatic robotic arm machine, which should be portable,accept the user inputs for picking and dropping the objects,The machine should not exceed the volume of __ cubic cm, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000,it contains 5 degrees of freedom and the machine should work continuously for 3 hours.
+**Problem definition version 1.2** : Design the semi-automatic robotic arm machine, which should be portable,accept the user inputs for picking and dropping the objects,The machine should not exceed the volume of 1000 cubic cms, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000,it contains 5 degrees of freedom and the machine should work continuously for 3 hours.
 
 --------------------------------------------------------------------------------------------------------------------------
 
@@ -65,7 +65,7 @@
 |6.|Have the on/off switch to operate.|
 |7.| Drop the object safely in the assembly of line.|
 --------------------------------------------------------------------------------------------------------------------------
-**Problem definition version 1.3** : Design the semi-automatic robotic arm machine, which should be portable,accept the user inputs for picking and dropping the objects,The machine should not exceed the volume of 500 cubic cm, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000,it contains 5 degrees of freedom and the arm should pick the objects from the different direction and drop it in assembly of line,it has bending of shoulder,elbow,wrist and rotation of base to complete the process of picking and dropping.
+**Problem definition version 1.3** : Design the semi-automatic robotic arm machine, which should be portable,accept the user inputs for picking and dropping the objects,The machine should not exceed the volume of 1000 cubic cms, should be able to drop 2 objects in assembly line per minute, budget to build should not exceed Rs.4000,it contains 5 degrees of freedom and the arm should pick the objects from the different direction and drop it in assembly of line,it has bending of shoulder, elbow,wrist and rotation of base to complete the process of picking and dropping.
 
 ***
 
