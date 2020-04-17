@@ -12,3 +12,7 @@ Gripper
 Assembled Model 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/Assembled%201.png)
 ![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/Assembled%202.png)
+
+***
+# Circuit Diagram
+![]()
