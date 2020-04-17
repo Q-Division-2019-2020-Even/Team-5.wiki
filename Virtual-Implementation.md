@@ -15,5 +15,4 @@ Assembled Model
 
 ***
 # Circuit Diagram
-![]()
 ![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/Circuit%20Diagram.png)
