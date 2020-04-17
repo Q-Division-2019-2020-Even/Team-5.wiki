@@ -19,4 +19,4 @@ Assembled Model
 
 ***
 # Motor Sizing
-![]()
+![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/Motor%20Sizing.png)
