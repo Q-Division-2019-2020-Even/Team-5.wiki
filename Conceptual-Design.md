@@ -9,7 +9,7 @@ Will make use of 5 potentiometers connected to aurdino and each potentiometer co
 Will make use of 4 servo motors and a DC motor in total which can be supplied with 2 24W power adapters.
 
 # Design-2
-![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/Design%202.jpeg?raw=true)
+![](https://github.com/Q-Division-2019-2020-Even/Team-5/blob/master/Design%202.jpg)
 ### Control:
 Will make use of MIT App Inventor to control the movements.
 ### Working:
